@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReadEase Admin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="dashboard.html">ReadEase Admin</a>
+    <nav class="nav">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="books.html">Books</a>
+      <a href="borrow.html">Borrow</a>
+      <a href="return.html">Return</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <h1>Admin Control Panel</h1>
+    <div class="split">
+      <section class="panel">
+        <h2>Add Author</h2>
+        <form class="form" id="authorForm">
+          <input id="authorName" placeholder="Author name" required>
+          <button type="submit">Add Author</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Add Category</h2>
+        <form class="form" id="categoryForm">
+          <input id="categoryName" placeholder="Category name" required>
+          <button type="submit">Add Category</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Add Book</h2>
+        <form class="form" id="bookForm">
+          <input id="bookTitle" placeholder="Title" required>
+          <input id="bookIsbn" placeholder="ISBN" required>
+          <input id="bookYear" type="number" placeholder="Published year" required>
+          <input id="authorIds" placeholder="Author IDs, example: 1,2">
+          <input id="categoryIds" placeholder="Category IDs, example: 1,3">
+          <button type="submit">Add Book</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Add Book Copy</h2>
+        <form class="form" id="copyForm">
+          <input id="copyBookId" type="number" placeholder="Book ID" required>
+          <button type="submit">Add Copy</button>
+        </form>
+      </section>
+    </div>
+
+    <p class="message" id="adminMessage"></p>
+
+    <h2>Students</h2>
+    <div id="studentsTable"></div>
+
+    <h2>Borrow Records</h2>
+    <div id="recordsTable"></div>
+
+    <h2>Overdue Books</h2>
+    <div id="overdueTable"></div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

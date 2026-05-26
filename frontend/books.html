@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReadEase Books</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="dashboard.html">ReadEase</a>
+    <nav class="nav">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="borrow.html">Borrow</a>
+      <a href="return.html">Return</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <div class="toolbar">
+      <div>
+        <h1>Book Catalogue</h1>
+        <p class="muted">Search by title, ISBN, author, or category.</p>
+      </div>
+      <input id="searchInput" type="search" placeholder="Search books">
+    </div>
+    <section class="grid" id="bookGrid"></section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/books.js"></script>
+</body>
+</html>

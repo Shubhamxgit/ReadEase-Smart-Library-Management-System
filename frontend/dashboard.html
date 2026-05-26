@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReadEase Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="dashboard.html">ReadEase</a>
+    <nav class="nav">
+      <a href="books.html">Books</a>
+      <a href="borrow.html">Borrow</a>
+      <a href="return.html">Return</a>
+      <a href="admin.html">Admin</a>
+      <button onclick="logout()">Logout</button>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <div class="toolbar">
+      <div>
+        <h1 id="welcome">Dashboard</h1>
+        <p class="muted">Track your current books, due dates, and reading activity.</p>
+      </div>
+    </div>
+
+    <section class="grid" id="dashboardCards"></section>
+    <h2>My Borrow Records</h2>
+    <div id="borrowTable"></div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

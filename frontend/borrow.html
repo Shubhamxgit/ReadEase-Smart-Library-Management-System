@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Borrow Book</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="dashboard.html">ReadEase</a>
+    <nav class="nav">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="books.html">Books</a>
+      <a href="return.html">Return</a>
+      <button onclick="logout()">Logout</button>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <h1>Borrow a Book</h1>
+      <form class="form" id="borrowForm">
+        <select id="bookSelect" required></select>
+        <button type="submit">Borrow Selected Book</button>
+      </form>
+      <p class="message" id="borrowMessage"></p>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/borrow.js"></script>
+</body>
+</html>

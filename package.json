@@ -1,0 +1,28 @@
+{
+  "name": "readease-smart-library-management-system",
+  "version": "1.0.0",
+  "description": "ReadEase - Smart Library Management System DBMS mini project using Node.js, Express, MySQL, HTML, CSS, and JavaScript.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
+  },
+  "keywords": [
+    "dbms",
+    "library-management",
+    "mysql",
+    "express",
+    "college-project"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.12.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
